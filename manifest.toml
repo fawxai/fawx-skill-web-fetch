@@ -1,0 +1,7 @@
+name = "web_fetch"
+version = "1.0.0"
+description = "Fetches and extracts readable content from URLs, converting HTML to clean text or markdown"
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
